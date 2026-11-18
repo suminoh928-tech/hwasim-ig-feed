@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "id": "18111952171911793",
+   "image": "img/18111952171911793.jpg",
+   "link": "https://www.instagram.com/p/Df3trWKI6fj/",
+   "caption": "증류소로 모시는날만 기다리고 있습니다..!",
+   "type": "CAROUSEL_ALBUM",
+   "time": "2026-11-18T05:05:17+0000"
+  },
+  {
    "id": "18385198171236269",
    "image": "img/18385198171236269.jpg",
    "link": "https://www.instagram.com/p/DfYlhe9CO1z/",
@@ -63,14 +71,6 @@
    "caption": "- 쌀의 즐거움 -\n미라온 'Almost There' 출시 안내\n\nSINGLE RICE KOREAN SOJU\nMIRAON 'ALMOST THERE'\nOloroso Sherry Cask Aged\n54.1% Cask S",
    "type": "IMAGE",
    "time": "2026-08-25T04:31:32+0000"
-  },
-  {
-   "id": "18239902501311432",
-   "image": "img/18239902501311432.jpg",
-   "link": "https://www.instagram.com/p/Db98CQyEWZk/",
-   "caption": "[8/17~8/21 응대 지연 안내]\n\n8월 17일부터 21일까지 화심주조 전 구성원이 일본 증류소 워크샵 일정으로 자리를 비웁니다.\n\n해당 기간 중에는 전화 및 메시지 응대가 어렵습니다.\n\n· 8월 21일(금) 예",
-   "type": "IMAGE",
-   "time": "2026-08-13T05:00:36+0000"
   }
  ]
 }

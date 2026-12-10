@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "id": "18254667631314205",
+   "image": "img/18254667631314205.jpg",
+   "link": "https://www.instagram.com/p/Dgudd5lIwbX/",
+   "caption": "겨울에만 만드는 소주가 있습니다.\n화심소주 군고구마, 12월 14일(월) 오후 6시에 돌아옵니다.\n\n군고구마를 반으로 가를 때 올라오는 그 달큰한 김과 노릇하고 달콤한 향.\n그 군고구마로 빚은 술인데,\n잔에 따르면 ",
+   "type": "CAROUSEL_ALBUM",
+   "time": "2026-12-09T11:21:52+0000"
+  },
+  {
    "id": "18111952171911793",
    "image": "img/18111952171911793.jpg",
    "link": "https://www.instagram.com/p/Df3trWKI6fj/",
@@ -63,14 +71,6 @@
    "caption": "",
    "type": "VIDEO",
    "time": "2026-10-04T06:59:12+0000"
-  },
-  {
-   "id": "17970907313938569",
-   "image": "img/17970907313938569.jpg",
-   "link": "https://www.instagram.com/p/DccyP1cEah6/",
-   "caption": "- 쌀의 즐거움 -\n미라온 'Almost There' 출시 안내\n\nSINGLE RICE KOREAN SOJU\nMIRAON 'ALMOST THERE'\nOloroso Sherry Cask Aged\n54.1% Cask S",
-   "type": "IMAGE",
-   "time": "2026-08-25T04:31:32+0000"
   }
  ]
 }

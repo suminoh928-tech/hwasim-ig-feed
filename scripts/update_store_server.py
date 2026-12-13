@@ -52,6 +52,7 @@ def products(tok):
                     continue
                 out.append({"id": str(ch["channelProductNo"]), "name": ch.get("name", ""),
                             "status": ch.get("statusType"),
+                            "display": ch.get("channelProductDisplayStatusType"),
                             "image": (ch.get("representativeImage") or {}).get("url", "")})
         if data.get("last", True) or page >= data.get("totalPages", 1):
             return out
@@ -65,6 +66,28 @@ def brand_of(name):
     if "개화" in name:
         return "gaehwa"
     return None
+
+
+def dump_cfg(cfg):
+    """기존 store_config.json 모양(상품 한 줄에 하나)을 유지해 변경 내역을 읽기 쉽게 한다."""
+    head = {k: v for k, v in cfg.items() if k != "products"}
+    lines = ["{"]
+    for k, v in head.items():
+        lines.append(" %s: %s," % (json.dumps(k), json.dumps(v, ensure_ascii=False)))
+    lines.append(' "products": {')
+    brands = list(cfg["products"].items())
+    for bi, (b, plist) in enumerate(brands):
+        tail = "," if bi < len(brands) - 1 else ""
+        if not plist:
+            lines.append("  %s: []%s" % (json.dumps(b), tail))
+            continue
+        lines.append("  %s: [" % json.dumps(b))
+        for i, item in enumerate(plist):
+            lines.append("   " + json.dumps(item, ensure_ascii=False) + ("," if i < len(plist) - 1 else ""))
+        lines.append("  ]" + tail)
+    lines.append(" }")
+    lines.append("}")
+    return "\n".join(lines) + "\n"
 
 
 def git(*args):
@@ -87,6 +110,9 @@ def main():
             else:
                 k.pop("soldout", None)
             continue
+        if p["display"] != "ON":
+            print("skip (not displayed):", p["id"], p["name"])
+            continue
         b = brand_of(p["name"])
         if not b:
             print("skip (brand unknown):", p["id"], p["name"])
@@ -96,7 +122,7 @@ def main():
             item["soldout"] = True
         cfg["products"].setdefault(b, []).insert(0, item)
         print("added", b, p["id"], p["name"])
-    cfg_path.write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    cfg_path.write_text(dump_cfg(cfg), encoding="utf-8")
     subprocess.run([sys.executable, str(REPO / "scripts" / "fetch_store.py")], check=True, cwd=REPO)
     git("add", "store_config.json", "docs/store.json", "docs/store-img")
     if subprocess.run(["git", "-C", str(REPO), "diff", "--cached", "--quiet"]).returncode:

@@ -5,7 +5,7 @@ docs/store.json·store-img를 만든 뒤 변경이 있으면 커밋·푸시한�
 
 키: /etc/hwasim-cs/commerce.env (root:hwcs 640) 의 NAVER_COMMERCE_ID, NAVER_COMMERCE_SECRET.
 저장소: /opt/hwasim-cs/hwasim-ig-feed (배포 키로 clone).
-규칙: 이미 목록에 있는 상품은 이미지·이름·품절만 갱신(영문명·브랜드는 유지).
+규칙: 이미 목록에 있는 상품은 이미지·품절만 갱신(이름·영문명은 사람이 정한 값 유지).
 새 상품은 이름에 '미라온'/'MIRAON'이면 miraon, '개화'면 gaehwa에 맨 앞에 추가. 그 외는 무시하고 로그만 남김.
 판매중지·삭제 상품은 목록에서 빼지 않는다(사람이 정리).
 """
@@ -82,7 +82,6 @@ def main():
             k = known[p["id"]]
             if p["image"]:
                 k["image"] = p["image"]
-            k["name"] = p["name"] or k["name"]
             if soldout:
                 k["soldout"] = True
             else:

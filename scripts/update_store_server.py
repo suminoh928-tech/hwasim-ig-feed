@@ -128,10 +128,13 @@ def main():
     if subprocess.run(["git", "-C", str(REPO), "diff", "--cached", "--quiet"]).returncode:
         git("-c", "user.name=hwasim-store-bot", "-c", "user.email=hwasim-store-bot@users.noreply.github.com",
             "commit", "-q", "-m", "Update store products (server)")
-        git("push", "-q")
-        print("pushed")
     else:
         print("no change")
+    ahead = subprocess.run(["git", "-C", str(REPO), "rev-list", "--count", "@{u}..HEAD"],
+                           capture_output=True, text=True).stdout.strip()
+    if ahead and ahead != "0":
+        git("push", "-q")
+        print("pushed", ahead, "commit(s)")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "id": "18041069414884328",
+   "image": "img/18041069414884328.jpg",
+   "link": "https://www.instagram.com/p/DhFQycCvMtk/",
+   "caption": "GUEST BARTENDING at SWALLOW BAR\n\n화심주조 대표이사 오수민이 한남동 바 스왈로에서 게스트 바텐딩을 합니다.\n1년에 단 한 번 열리는 게스트 바텐딩입니다.\n\n📅 12월 18일(금) · 12월 ",
+   "type": "IMAGE",
+   "time": "2026-12-18T07:53:38+0000"
+  },
+  {
    "id": "18254667631314205",
    "image": "img/18254667631314205.jpg",
    "link": "https://www.instagram.com/p/Dgudd5lIwbX/",
@@ -63,14 +71,6 @@
    "caption": "[2026 IWSC 소주 트로피 수상]\n\n미라온 스틸영 싱글 라이스 소주(Miraon Still Young Single Rice Soju)가\n2026 IWSC에서 98점 Gold Outstanding을 받고 소주 부",
    "type": "IMAGE",
    "time": "2026-10-08T04:38:47+0000"
-  },
-  {
-   "id": "18098515673410429",
-   "image": "img/18098515673410429.jpg",
-   "link": "https://www.instagram.com/reel/DeEC5fZvORk/",
-   "caption": "",
-   "type": "VIDEO",
-   "time": "2026-10-04T06:59:12+0000"
   }
  ]
 }

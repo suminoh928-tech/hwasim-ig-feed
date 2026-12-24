@@ -1,6 +1,14 @@
 {
  "posts": [
   {
+   "id": "17963403876297815",
+   "image": "img/17963403876297815.jpg",
+   "link": "https://www.instagram.com/p/DhUPRY1PBcN/",
+   "caption": "[일정 정정] 1월 3일(일)까지 휴무 · 1월 4일(월)부터 순차 출고\n\n이미지에 적힌 휴무 일정이 변경되었습니다. 혼선을 드려 죄송합니다.\n\n화심주조 증류소는 2026년 12월 25일(금)부터 2027년 1월 3",
+   "type": "IMAGE",
+   "time": "2026-12-24T03:29:00+0000"
+  },
+  {
    "id": "18041069414884328",
    "image": "img/18041069414884328.jpg",
    "link": "https://www.instagram.com/p/DhFQycCvMtk/",
@@ -63,14 +71,6 @@
    "caption": "MIRAON SINGLE CASK N.60\nMakgeolli Cask Matured\n59.7% ABV / 700ml\n\n미라온 싱글캐스크 N.60을 출시합니다.\n\n이번 싱글캐스크는 구운 쌀을 기반으로 한 미라온 원액을",
    "type": "IMAGE",
    "time": "2026-10-09T04:40:05+0000"
-  },
-  {
-   "id": "18018953675928736",
-   "image": "img/18018953675928736.jpg",
-   "link": "https://www.instagram.com/p/DeOGDaMGeMs/",
-   "caption": "[2026 IWSC 소주 트로피 수상]\n\n미라온 스틸영 싱글 라이스 소주(Miraon Still Young Single Rice Soju)가\n2026 IWSC에서 98점 Gold Outstanding을 받고 소주 부",
-   "type": "IMAGE",
-   "time": "2026-10-08T04:38:47+0000"
   }
  ]
 }
